@@ -1,0 +1,30 @@
+PMID,Author_Year,Claim_Supported,What_Is_Verified,What_Could_Not_Be_Verified_At_Claim_Level
+31049868,Abulfathi AA (2019),Rifampicin nonlinear/saturable PKPD & autoinduction framework,"PubMed title, abstract effect size, and metadata",Abstract Verified (Full-text constants unverified)
+42813385,Alkhafaji S (2026),"Ethambutol population PK/PD parameters (Study 31, N=1,493)","PubMed title, abstract effect size, and metadata",Abstract Verified (Exact Table CL/Vd params unverified)
+40023541,Rebecca Yowaraj M (2025),First-line TB/DM drug interaction background (removed as INS hypo source),"PubMed title, abstract effect size, and metadata",Abstract Verified
+24491572,Macha S (2014),Empagliflozin-rifampicin PK DDI,"PubMed title, abstract effect size, and metadata",Abstract Verified (Single-dose->steady-state extrapolated)
+28570924,Monami M (2017),SGLT2i DKA RCT meta-analysis (Monami et al. 2017),"PubMed title, abstract effect size, and metadata",Abstract Verified (Exact 6-mo cumulative % unverified)
+23061428,Kasichayanula S (2013),Dapagliflozin-rifampicin PK/PD DDI,"PubMed title, abstract effect size, and metadata",Abstract Verified
+41804593,Gomes DS (2026),Scoping review of anti-TB drug DDIs with novel antidiabetics,"PubMed title, abstract effect size, and metadata",Abstract Verified
+11136298,Niemi M (2000),Glimepiride-rifampicin CYP2C9 PK DDI (NOT cited for hypoglycemia rates),"PubMed title, abstract effect size, and metadata",Abstract Verified
+20690781,Scheen AJ (2010),Sitagliptin DDI profile supporting neutral SITA rif_auc_ratio=1.00 primary,"PubMed title, abstract effect size, and metadata",Abstract Verified (No direct RIF-SITA trial available)
+28237037,Perez-Navarro LM (2017),"TB-DM external validation: 2-mo Pos RR, Relapse HR, Failure aHR","PubMed title, abstract effect size, and metadata",Abstract Verified (Table strata unverified)
+31439109,Huangfu P (2019),TB-DM external validation: pooled Relapse OR,"PubMed title, abstract effect size, and metadata",Abstract Verified (Individual study table unverified)
+24030920,Schopman JE (2014),Direct sulfonylurea hypoglycemia meta-analysis by biochemical cutoff,"PubMed title, abstract effect size, and metadata",Abstract Verified (Glimepiride-only stratified table paywalled)
+24948511,Ridderstråle M (2014),Direct glimepiride + MET 104-wk RCT (EMPA-REG H2H-SU) <=3.9 mmol/L hypoglycemia,"PubMed title, abstract effect size, and metadata",Abstract Verified (24-wk interim rate paywalled)
+31536101,Rosenstock J (2019),CAROLINA 6.3-yr RCT: long-term glimepiride hypoglycemic AE incidence,"PubMed title, abstract effect size, and metadata",Abstract Verified (24-week slice unverified)
+25929311,Ritzel R (2015),EDITION 1-3 patient-level 6-mo meta-analysis: IGlar severe hypoglycemia & HbA1c,"PubMed title, abstract effect size, and metadata",OA Full-Text Verified for severe % & -1.02% HbA1c (Fig 3A <=3.9% participant % unverified)
+39927997,Saboo B (2025),ABEX Phase 4 Indian IGlar 24-wk trial: Level 2 <=54 mg/dL hypoglycemia & HbA1c,"PubMed title, abstract effect size, and metadata",Abstract Verified (Full-text tables inaccessible)
+14578243,Riddle MC (2003),Treat-to-Target IGlar 24-wk RCT: glycemic target & nocturnal hypoglycemia,"PubMed title, abstract effect size, and metadata",Abstract Verified (Exact overall total symptomatic hypo % unverified)
+27493136,Hadjadj S (2016),EMPA+MET BID vs monotherapies 24-wk RCT,"PubMed title, abstract effect size, and metadata",Abstract Verified (Sub-arm 500 vs 1000 BID exact decimals in full text)
+24722494,Häring HU (2014),EMPA add-on to MET 24-wk RCT,"PubMed title, abstract effect size, and metadata",Abstract Verified
+24622369,Roden M (2013),EMPA & SITA 24-wk monotherapy RCT,"PubMed title, abstract effect size, and metadata",Abstract Verified
+17130196,Aschner P (2006),Sitagliptin 100 mg QD 24-wk monotherapy RCT,"PubMed title, abstract effect size, and metadata",Abstract Verified
+8842603,Goldberg RB (1996),Glimepiride dose-response 14-wk RCT,"PubMed title, abstract effect size, and metadata",Abstract Verified
+35144181,Metwally AS (2022),TB-DM rifampicin PK meta-analysis,"PubMed title, abstract effect size, and metadata",Abstract Verified (SMD->mean ratio bounds approximate)
+30420407,Romanowski K (2019),Standard 6-mo HRZE IPD meta-analysis (Romanowski et al. 2019),"PubMed title, abstract effect size, and metadata",Abstract Verified
+25337748,Merle CS (2014),OFLOTUB 24-month HRZE standard control comparator,"PubMed title, abstract effect size, and metadata",OA Abstract Verified (Stratum table unverified)
+19406981,Dorman SE (2009),TBTC Study 28 high-cavitary (76%) 8-week culture conversion benchmark,"PubMed title, abstract effect size, and metadata",Abstract Verified
+42560062 / Extrapolation,Rossouw (2026) -> T2DM,Metformin -24% RIF / -15.6% INH bioavailability reduction,500 mg BID RCT in HIV+ non-DM South African adults (N=78),"No TB PK trial has directly measured -24% RIF F in HIV-negative T2DM or at metformin 1,000 mg BID"
+24491572 / Extrapolation,Macha (2014) -> Steady-state RIF,"Empagliflozin exposure on chronic 600-1,200 mg RIF",Single-dose EMPA 10 mg + single-dose RIF 600 mg OATP1B1 inhibition (+35.2% AUC),Chronic multi-week CYP/UGT induction net steady-state effect on EMPA during active TB-DM co-treatment
+Model_Structure (MALA & R25 Adherence),Inzucchi (2014) / Engine,"0 MALA events in N=2,000 & R25+MET 85% adherence uptick",Background MALA incidence 3-10/100k py; decoupled DILI diagnostic test,"Rare MALA risk cannot be empirically evaluated in N=2,000; R25+MET adherence pattern is a model-structure artefact, not clinical data"

@@ -1,0 +1,8 @@
+Component,Default_Weight,Direction
+tb_cure_12m,55.0,Reward
+hba1c_lt7,45.0,Reward
+dili_event,-28.0,Penalty
+hypo_event,-20.0,Penalty
+dka_event,-28.0,Penalty
+lactic_event,-35.0,Penalty
+gi_event,-6.0,Penalty

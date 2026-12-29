@@ -1,0 +1,10 @@
+arm,n_schemes,rank1_cnt_base_with_rare,rank1_pct_base_with_rare,rank1_cnt_zero_with_rare,rank1_pct_zero_with_rare,rank1_cnt_base_no_rare,rank1_pct_base_no_rare,rank1_cnt_zero_no_rare,rank1_pct_zero_no_rare
+HRZE+INS,18,1,5.6,16,88.9,1,7.1,12,85.7
+HRZE+MET,18,0,0.0,0,0.0,0,0.0,0,0.0
+HRZE-R750+MET,18,0,0.0,0,0.0,0,0.0,0,0.0
+HRZE-R25+MET,18,0,0.0,1,5.6,0,0.0,1,7.1
+HRZE-R750+MET+EMPA,18,17,94.4,1,5.6,13,92.9,1,7.1
+HRZE+EMPA,18,0,0.0,0,0.0,0,0.0,0,0.0
+HRZE+DAPA,18,0,0.0,0,0.0,0,0.0,0,0.0
+HRZE+SITA,18,0,0.0,0,0.0,0,0.0,0,0.0
+HRZE+GLIM,18,0,0.0,0,0.0,0,0.0,0,0.0

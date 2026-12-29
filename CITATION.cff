@@ -1,0 +1,17 @@
+cff-version: 1.2.0
+message: "If you use this software, please cite it using the metadata below."
+title: "TB-DM-COTX: Dual-Disease In Silico Virtual Clinical Trial for Pulmonary DS-TB and Type 2 Diabetes Co-Treatment"
+version: "2.2.0"
+date-released: "2026-12-28"
+license: MIT
+authors:
+  - family-names: "Contributor"
+    given-names: "TB-DM-COTX"
+keywords:
+  - tuberculosis
+  - diabetes mellitus
+  - virtual clinical trial
+  - pharmacokinetics
+  - pharmacodynamics
+  - drug-drug interactions
+  - quantitative systems pharmacology

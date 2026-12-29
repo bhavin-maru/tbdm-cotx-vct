@@ -1,0 +1,9 @@
+HDT_Scenario,subgroup,subgroup_label,top_arm,comparator_arm,top_ddnb,comp_ddnb,diff_ddnb,ui_lo,ui_hi,includes_zero,conclusion
+Zero_HDT_0.0,hba1c_mild,Mild DM (HbA1c 6.5–7.9%),HRZE+SITA,HRZE+EMPA,90.93,90.51,0.42,0.13,0.85,False,higher than
+Zero_HDT_0.0,hba1c_mild,Mild DM (HbA1c 6.5–7.9%),HRZE+SITA,HRZE+INS,90.93,87.03,3.9,3.29,4.46,False,higher than
+Zero_HDT_0.0,hba1c_mod,Moderate DM (HbA1c 8.0–9.9%),HRZE-R750+MET+EMPA,HRZE-R25+MET,84.4,84.33,0.06,-1.13,1.41,True,comparable to
+Zero_HDT_0.0,hba1c_mod,Moderate DM (HbA1c 8.0–9.9%),HRZE-R750+MET+EMPA,HRZE+INS,84.4,83.34,1.06,-0.38,2.4,True,comparable to
+Zero_HDT_0.0,hba1c_sev,Severe DM (HbA1c >=10.0%),HRZE+INS,HRZE-R750+MET+EMPA,72.83,67.33,5.5,4.17,6.98,False,higher than
+Zero_HDT_0.0,cavitary,Cavitary TB (Non-Interpretable for Ranking),SUPPRESSED (NON_INTERPRETABLE_FOR_RANKING),HRZE+INS,79.49,68.0,,,,True,suppressed (NON_INTERPRETABLE_FOR_RANKING)
+Zero_HDT_0.0,noncavitary,Non-Cavitary TB (Smear 0/1+),HRZE+INS,HRZE-R750+MET+EMPA,89.88,88.51,1.37,-0.04,2.41,True,comparable to
+Zero_HDT_0.0,ckd_dm,CKD-DM (eGFR 45–60),HRZE+INS,HRZE-R750+MET+EMPA,83.95,79.29,4.65,3.2,6.43,False,higher than

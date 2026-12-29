@@ -1,0 +1,55 @@
+subgroup,subgroup_label,arm,ranking_suppressed,cure_pct_base,cure_pct_zero,lt7_pct_base,lt7_pct_zero,hypo_pct,dili_pct,ddnb_base,ddnb_base_lo,ddnb_base_hi,ddnb_zero,ddnb_zero_lo,ddnb_zero_hi
+hba1c_mild,Mild DM (HbA1c 6.5–7.9%),HRZE+INS,False,85.7,85.7,100.0,100.0,15.2,6.8,87.03,85.64,88.18,87.03,85.77,88.41
+hba1c_mild,Mild DM (HbA1c 6.5–7.9%),HRZE+MET,False,88.4,82.0,100.0,100.0,1.5,5.7,90.86,89.7,92.13,87.34,85.97,88.72
+hba1c_mild,Mild DM (HbA1c 6.5–7.9%),HRZE-R750+MET,False,90.2,86.0,100.0,100.0,1.5,6.5,91.48,90.39,92.5,89.17,88.32,90.43
+hba1c_mild,Mild DM (HbA1c 6.5–7.9%),HRZE-R25+MET,False,91.8,91.5,100.0,100.0,1.5,13.3,90.01,88.64,91.32,89.85,88.54,90.95
+hba1c_mild,Mild DM (HbA1c 6.5–7.9%),HRZE-R750+MET+EMPA,False,90.6,86.1,100.0,100.0,2.3,6.5,91.38,90.34,92.61,88.91,87.81,90.11
+hba1c_mild,Mild DM (HbA1c 6.5–7.9%),HRZE+EMPA,False,87.5,87.5,99.7,99.7,2.1,6.8,90.51,89.48,91.61,90.51,89.45,91.83
+hba1c_mild,Mild DM (HbA1c 6.5–7.9%),HRZE+DAPA,False,87.4,87.4,98.0,98.0,2.1,6.8,90.38,89.25,91.68,90.38,89.14,91.76
+hba1c_mild,Mild DM (HbA1c 6.5–7.9%),HRZE+SITA,False,88.4,88.4,95.3,95.3,1.7,6.8,90.93,89.15,92.32,90.93,89.75,92.23
+hba1c_mild,Mild DM (HbA1c 6.5–7.9%),HRZE+GLIM,False,87.2,87.2,98.7,98.7,9.8,6.8,88.84,87.31,90.17,88.84,87.22,90.29
+hba1c_mod,Moderate DM (HbA1c 8.0–9.9%),HRZE+INS,False,80.4,80.4,78.6,78.6,13.7,7.3,83.34,82.1,84.86,83.34,81.92,84.79
+hba1c_mod,Moderate DM (HbA1c 8.0–9.9%),HRZE+MET,False,82.4,74.0,34.6,34.6,0.8,7.2,82.26,80.77,83.53,77.64,76.07,79.01
+hba1c_mod,Moderate DM (HbA1c 8.0–9.9%),HRZE-R750+MET,False,86.1,78.2,34.6,34.6,0.8,7.6,84.0,82.9,85.42,79.65,77.95,81.35
+hba1c_mod,Moderate DM (HbA1c 8.0–9.9%),HRZE-R25+MET,False,92.1,90.7,34.6,34.6,0.8,13.8,85.1,83.85,86.41,84.33,82.87,85.67
+hba1c_mod,Moderate DM (HbA1c 8.0–9.9%),HRZE-R750+MET+EMPA,False,87.9,80.2,79.5,79.5,1.8,7.6,88.63,87.14,89.82,84.4,82.67,86.29
+hba1c_mod,Moderate DM (HbA1c 8.0–9.9%),HRZE+EMPA,False,80.5,80.5,15.9,15.9,1.9,7.3,78.36,76.9,80.1,78.36,76.51,79.69
+hba1c_mod,Moderate DM (HbA1c 8.0–9.9%),HRZE+DAPA,False,80.4,80.4,6.2,6.2,1.9,7.3,75.91,74.22,77.48,75.91,74.76,77.12
+hba1c_mod,Moderate DM (HbA1c 8.0–9.9%),HRZE+SITA,False,80.7,80.7,2.1,2.1,1.2,7.3,74.65,72.98,76.38,74.65,73.17,76.2
+hba1c_mod,Moderate DM (HbA1c 8.0–9.9%),HRZE+GLIM,False,80.2,80.2,8.6,8.6,8.8,7.3,75.11,73.43,76.35,75.11,73.55,76.15
+hba1c_sev,Severe DM (HbA1c >=10.0%),HRZE+INS,False,69.7,69.7,19.4,19.4,15.2,6.5,72.83,71.11,74.25,72.83,71.11,74.67
+hba1c_sev,Severe DM (HbA1c >=10.0%),HRZE+MET,False,69.3,58.6,0.5,0.5,1.2,5.9,55.91,54.26,57.7,50.02,47.75,52.1
+hba1c_sev,Severe DM (HbA1c >=10.0%),HRZE-R750+MET,False,76.2,65.6,0.5,0.5,1.2,6.4,59.46,57.63,61.13,53.63,51.66,55.04
+hba1c_sev,Severe DM (HbA1c >=10.0%),HRZE-R25+MET,False,89.4,86.1,0.5,0.5,1.1,12.4,64.63,63.55,65.87,62.82,61.48,64.75
+hba1c_sev,Severe DM (HbA1c >=10.0%),HRZE-R750+MET+EMPA,False,79.6,68.3,16.7,16.7,1.9,6.4,73.54,72.0,75.02,67.33,65.61,69.28
+hba1c_sev,Severe DM (HbA1c >=10.0%),HRZE+EMPA,False,66.3,66.3,0.0,0.0,2.1,6.5,48.15,46.37,50.1,48.15,46.23,49.78
+hba1c_sev,Severe DM (HbA1c >=10.0%),HRZE+DAPA,False,65.0,65.0,0.0,0.0,2.1,6.5,43.7,41.82,45.43,43.7,41.87,45.37
+hba1c_sev,Severe DM (HbA1c >=10.0%),HRZE+SITA,False,66.1,66.1,0.0,0.0,1.5,6.5,42.38,40.4,44.09,42.38,40.78,43.97
+hba1c_sev,Severe DM (HbA1c >=10.0%),HRZE+GLIM,False,64.8,64.8,0.0,0.0,9.9,6.5,43.08,41.34,44.68,43.08,41.42,44.67
+cavitary,Cavitary TB (Non-Interpretable for Ranking),HRZE+INS,True,55.9,55.9,70.8,70.8,17.0,7.2,68.0,65.88,69.57,68.0,65.86,69.7
+cavitary,Cavitary TB (Non-Interpretable for Ranking),HRZE+MET,True,58.8,38.6,48.5,48.5,0.7,6.3,65.13,62.92,67.36,54.02,51.95,55.97
+cavitary,Cavitary TB (Non-Interpretable for Ranking),HRZE-R750+MET,True,69.3,50.5,48.5,48.5,0.7,6.8,70.61,68.98,72.43,60.27,58.3,62.48
+cavitary,Cavitary TB (Non-Interpretable for Ranking),HRZE-R25+MET,True,91.6,88.7,48.5,48.5,0.7,11.3,81.08,79.55,82.44,79.49,78.16,80.86
+cavitary,Cavitary TB (Non-Interpretable for Ranking),HRZE-R750+MET+EMPA,True,74.9,54.8,69.4,69.4,1.5,6.8,78.36,76.64,79.99,67.31,65.58,68.93
+cavitary,Cavitary TB (Non-Interpretable for Ranking),HRZE+EMPA,True,55.8,55.8,42.2,42.2,1.2,7.2,61.16,59.27,63.26,61.16,59.14,63.56
+cavitary,Cavitary TB (Non-Interpretable for Ranking),HRZE+DAPA,True,54.4,54.4,38.3,38.3,1.2,7.2,58.63,56.65,60.44,58.63,56.65,60.47
+cavitary,Cavitary TB (Non-Interpretable for Ranking),HRZE+SITA,True,56.2,56.2,35.2,35.2,1.0,7.2,58.49,56.26,60.48,58.49,56.38,60.27
+cavitary,Cavitary TB (Non-Interpretable for Ranking),HRZE+GLIM,True,53.3,53.3,39.1,39.1,10.1,7.2,56.7,54.35,58.97,56.7,54.34,59.09
+noncavitary,Non-Cavitary TB (Smear 0/1+),HRZE+INS,False,93.7,93.7,70.7,70.7,13.0,6.2,89.88,88.32,91.11,89.88,88.79,90.87
+noncavitary,Non-Cavitary TB (Smear 0/1+),HRZE+MET,False,93.2,92.6,51.1,51.1,1.6,6.5,84.53,83.22,85.93,84.2,82.97,85.37
+noncavitary,Non-Cavitary TB (Smear 0/1+),HRZE-R750+MET,False,93.2,92.7,51.1,51.1,1.6,7.0,84.24,82.71,85.35,83.97,82.37,85.21
+noncavitary,Non-Cavitary TB (Smear 0/1+),HRZE-R25+MET,False,92.0,92.0,51.1,51.1,1.6,12.6,81.62,80.23,82.98,81.62,80.09,82.89
+noncavitary,Non-Cavitary TB (Smear 0/1+),HRZE-R750+MET+EMPA,False,93.4,93.0,70.1,70.1,2.6,7.0,88.73,87.69,89.8,88.51,87.59,89.48
+noncavitary,Non-Cavitary TB (Smear 0/1+),HRZE+EMPA,False,93.6,93.6,43.5,43.5,1.9,6.2,82.52,81.25,83.89,82.52,81.46,83.96
+noncavitary,Non-Cavitary TB (Smear 0/1+),HRZE+DAPA,False,93.6,93.6,38.9,38.9,1.9,6.2,80.8,79.47,82.13,80.8,79.57,82.45
+noncavitary,Non-Cavitary TB (Smear 0/1+),HRZE+SITA,False,93.7,93.7,35.8,35.8,1.1,6.2,79.93,78.55,81.41,79.93,78.49,81.27
+noncavitary,Non-Cavitary TB (Smear 0/1+),HRZE+GLIM,False,93.7,93.7,39.9,39.9,8.5,6.2,80.05,78.49,81.37,80.05,78.54,81.33
+ckd_dm,CKD-DM (eGFR 45–60),HRZE+INS,False,83.5,83.5,68.7,68.7,15.1,5.6,83.95,82.53,85.08,83.95,82.52,85.28
+ckd_dm,CKD-DM (eGFR 45–60),HRZE+MET,False,82.1,74.8,41.4,41.4,0.4,6.9,75.8,74.0,77.41,71.79,69.62,73.85
+ckd_dm,CKD-DM (eGFR 45–60),HRZE-R750+MET,False,85.0,80.0,41.4,41.4,0.4,7.7,77.05,75.13,78.64,74.3,72.53,75.99
+ckd_dm,CKD-DM (eGFR 45–60),HRZE-R25+MET,False,90.8,89.9,41.4,41.4,0.4,14.0,77.89,76.4,79.4,77.4,75.99,78.86
+ckd_dm,CKD-DM (eGFR 45–60),HRZE-R750+MET+EMPA,False,86.8,81.2,56.9,56.9,1.1,7.7,82.37,80.54,83.88,79.29,77.88,80.9
+ckd_dm,CKD-DM (eGFR 45–60),HRZE+EMPA,False,81.0,81.0,32.2,32.2,1.8,5.6,71.6,69.65,73.63,71.6,69.41,73.19
+ckd_dm,CKD-DM (eGFR 45–60),HRZE+DAPA,False,80.6,80.6,30.6,30.6,1.8,5.6,70.23,68.51,72.45,70.23,68.16,72.3
+ckd_dm,CKD-DM (eGFR 45–60),HRZE+SITA,False,82.1,82.1,33.2,33.2,1.3,5.6,72.83,71.35,74.83,72.83,70.8,74.41
+ckd_dm,CKD-DM (eGFR 45–60),HRZE+GLIM,False,81.1,81.1,38.1,38.1,12.8,5.6,72.01,70.3,73.55,72.01,70.1,73.83

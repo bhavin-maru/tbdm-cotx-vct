@@ -1,0 +1,12 @@
+Parameter_Target,Metric,Simulated,IQR_Low,IQR_High,Published_Target,Ratio_Sim_to_Target,Rel_Error_Pct,Sim_CV_Pct,Obs_CV_Pct,Unit,Source_PMID,Notes
+RIF 600 mg (no MET),Week-5 DOPT AUC0-24 (mg*h/L),37.55,27.41,50.61,35.9,1.046,4.6,45.4,49.8,mg*h/L,PMID:42560062,Realized trial_95 median=36.09 CV=52.6%; baseline CL/F 13.1 L/h x autoind 1.18 = 15.46 L/h vs 15.8 L/h
+RIF 600 mg (+ MET),Week-5 DOPT AUC0-24 (mg*h/L),28.55,20.89,38.6,27.1,1.054,5.35,45.4,60.4,mg*h/L,PMID:42560062,Realized trial_95 median=27.50 CV=52.3%; -24.0% RIF F
+INH 300 mg pooled (no MET),Week-5 DOPT AUC0-24 (mg*h/L),18.56,11.17,30.3,18.2,1.02,1.97,56.6,-,mg*h/L,PMID:42560062,Pooled HIV+ non-DM reference
+INH 300 mg pooled (+ MET),Week-5 DOPT AUC0-24 (mg*h/L),15.68,9.42,25.59,15.6,1.005,0.49,56.6,-,mg*h/L,PMID:42560062,-15.6% INH F
+INH Fast/Int NAT2 (no MET),Week-5 DOPT AUC0-24 (mg*h/L),10.64,8.71,13.09,11.0,0.967,-3.28,30.2,28.7,mg*h/L,PMID:42560062,"Table 2 PMID:42560062 (CL 28.8 L/h, CV 16.9%, F CV 21.8%)"
+INH Fast/Int NAT2 (+ MET),Week-5 DOPT AUC0-24 (mg*h/L),8.99,7.37,11.06,9.43,0.953,-4.69,30.2,30.1,mg*h/L,PMID:42560062,Table 2 PMID:42560062
+INH Slow NAT2 (no MET),Week-5 DOPT AUC0-24 (mg*h/L),29.23,23.59,36.4,30.1,0.971,-2.89,32.1,28.6,mg*h/L,PMID:42560062,Table 2 PMID:42560062 (CL 10.5 L/h)
+INH Slow NAT2 (+ MET),Week-5 DOPT AUC0-24 (mg*h/L),24.69,19.91,30.72,25.8,0.957,-4.31,32.1,29.5,mg*h/L,PMID:42560062,Table 2 PMID:42560062
+PZA 1200-1500 mg (no MET),Week-5 DOPT AUC0-24 (mg*h/L),368.36,302.75,443.79,419.0,0.879,-12.08,28.4,31.7,mg*h/L,PMID:42560062,WHO 1500 mg band vs SA 1600 mg 4-FDC; -11.8% difference not refit
+PZA 1200-1500 mg (+ MET),Week-5 DOPT AUC0-24 (mg*h/L),368.36,302.75,443.79,370.0,0.996,-0.44,28.4,36.4,mg*h/L,PMID:42560062,PMID:42560062 found no statistically significant MET effect on PZA
+Non-DM 8-wk stable MGIT conv,Study 31 2-consec neg <=d70 (%),63.35,61.71,65.28,63.4,0.999,-0.08,-,-,%,PMID:33951360,NONDM_KILL_SCALE=0.835 fitted solely on mode='nondm'

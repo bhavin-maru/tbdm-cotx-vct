@@ -1,0 +1,4 @@
+Endpoint,DM_Pct,NonDM_Pct,OR,OR_Lo,OR_Hi,Cox_HR,HR_Lo,HR_Hi
+Composite micro_fail (~ever_conv | relapsed),14.35,6.2,2.53,1.97,3.18,2.41,1.97,2.99
+On-treatment persistence (~ever_conv),10.15,4.1,2.63,2.02,3.28,-,-,-
+Post-treatment relapse (relapsed),12.3,5.6,2.36,1.86,3.01,2.27,1.9,2.87

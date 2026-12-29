@@ -1,0 +1,6 @@
+Cohort,Outcome,Role,Obs_Value,Source
+Non-DM (HRZE standard),8-week stable MGIT conversion (%),Calibration Target (matched by NONDM_KILL_SCALE=0.835),63.4%,"Study 31 control (Dorman et al. 2021, PMID:33951360, N=768)"
+Non-DM (HRZE standard),12-month relapse-free cure (%),Held-out Absolute Comparator,85.4% (m-eligible) / 90.4% (assessable); 82.8% (OFLOTUB 24m); 96.8-98.5% (PredictTB 6m),PMID:33951360; PMID:25337748; PMID:41499522
+Non-DM (HRZE standard),12-month TB relapse (%),Held-out Absolute Comparator,"5.6% (67/1,189 IPD meta); 5.1% (Study 22 RMP control); 7.1% (OFLOTUB)",Romanowski et al. 2019 (PMID:30420407); Hamilton et al. 2008 (PMID:18713505); Merle et al. 2014 (PMID:25337748)
+"DM (HRZE, no MET / MET)",2-month sputum culture conversion (%),Held-out Absolute Comparator,50.0% (15/30 pre-TDM VA cohort); 62.8% no-MET / 67.7% MET (Lee 2018),Alkabab et al. 2017 (PMID:28166721); Lee et al. 2018 (PMID:29540054)
+Cavitary vs Non-Cavitary HRZE (Non-DM ref),Relapse / unfavorable rate (%),External Stratum Plausibility Benchmark,"Never-cavitary relapse 2.5%, baseline resolved cavity 7.6%, persistent EOT cavity 17.3% (Hamilton 2008); baseline cavity + 2m smear+ relapse 10% (Romanowski 2019); PredictTB extensive cavitary 3.2% vs less-extensive 1.5%; Study 28 8w conv 54.9% (76% cavitary)",PMID:18713505; PMID:30420407; PMID:41499522; PMID:19406981

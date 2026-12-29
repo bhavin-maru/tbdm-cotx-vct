@@ -1,0 +1,8 @@
+{
+  "breakeven_met_hdt_mult_exact_parity": 0.5143,
+  "breakeven_eff_immune_boost_log10_d": 0.00874,
+  "ins_ddnb": 82.58,
+  "dual_ddnb_at_0": 80.49,
+  "dual_ddnb_at_050": 82.5,
+  "dual_ddnb_at_100": 84.42
+}

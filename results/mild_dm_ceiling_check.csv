@@ -1,0 +1,10 @@
+arm,hba1c_lt7_pct,hba1c_wk24_mean,delta_hba1c_mean,ddnb_glyc_frac_pct,ddnb_score,saturated_at_100pct
+HRZE+INS,100.0,6.52,-0.69,100.0,87.03,True
+HRZE+MET,100.0,6.14,-1.07,100.0,90.86,True
+HRZE-R750+MET,100.0,6.14,-1.07,100.0,91.48,True
+HRZE-R25+MET,100.0,6.14,-1.07,100.0,90.01,True
+HRZE-R750+MET+EMPA,100.0,5.83,-1.38,100.0,91.38,True
+HRZE+EMPA,99.7,6.29,-0.92,100.0,90.51,False
+HRZE+DAPA,98.0,6.39,-0.82,99.8,90.38,False
+HRZE+SITA,95.3,6.45,-0.76,99.5,90.93,False
+HRZE+GLIM,98.7,6.37,-0.84,99.9,88.84,False

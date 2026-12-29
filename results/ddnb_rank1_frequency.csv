@@ -1,0 +1,10 @@
+HDT_Scenario,Include_MALA_euDKA,arm,n_schemes,rank1_count,rank1_pct
+Baseline_HDT_1.0,True,HRZE+INS,18,1,5.6
+Baseline_HDT_1.0,True,HRZE+MET,18,0,0.0
+Baseline_HDT_1.0,True,HRZE-R750+MET,18,0,0.0
+Baseline_HDT_1.0,True,HRZE-R25+MET,18,0,0.0
+Baseline_HDT_1.0,True,HRZE-R750+MET+EMPA,18,17,94.4
+Baseline_HDT_1.0,True,HRZE+EMPA,18,0,0.0
+Baseline_HDT_1.0,True,HRZE+DAPA,18,0,0.0
+Baseline_HDT_1.0,True,HRZE+SITA,18,0,0.0
+Baseline_HDT_1.0,True,HRZE+GLIM,18,0,0.0
